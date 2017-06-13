@@ -1,12 +1,12 @@
-# JMata
+## JMata
 Java Automata-based programming library by Jongsun Yoo.
-## Gradle
+### Gradle
 ```
 dependencies {
 	compile 'kr.co.plasticcity:jmata:v.0.8.2'
 }
 ```
-## Maven
+### Maven
 ```
 <dependency>
 	<groupId>kr.co.plasticcity</groupId>
@@ -15,7 +15,7 @@ dependencies {
 	<type>pom</type>
 </dependency>
 ```
-## Example Code
+### Example Code
 ```
 
 ```
