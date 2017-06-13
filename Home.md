@@ -1,10 +1,8 @@
-## JMata
-Automata-based programming library for Java by Jongsun Yoo.
-### Gradle
+## Gradle
 ```
 compile 'kr.co.plasticcity:jmata:v.0.8.2'
 ```
-### Maven
+## Maven
 ```
 <dependency>
 	<groupId>kr.co.plasticcity</groupId>
@@ -13,7 +11,7 @@ compile 'kr.co.plasticcity:jmata:v.0.8.2'
 	<type>pom</type>
 </dependency>
 ```
-### Example Code
+## Example Code
 ```
 JMata.initialize(log -> System.out.println(log));
 
@@ -39,7 +37,7 @@ JMata.runMachine(SampleMachine.class);
 
 JMata.inputTo(SampleMachine.class, "start");
 ```
-### License
+## License
 ```$xslt
 Copyright 2016 Jongsun Yoo
 
