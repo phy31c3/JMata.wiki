@@ -5,7 +5,7 @@ repositories {
 }
 
 dependencies {
-	compile 'kr.co.plasticcity:jmata:0.9.0'
+	compile 'kr.co.plasticcity:jmata:0.9.1'
 }
 ```
 ## Maven
