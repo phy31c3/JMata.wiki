@@ -5,7 +5,7 @@ repositories {
 }
 
 dependencies {
-	compile 'kr.co.plasticcity:jmata:0.9.1'
+	compile 'kr.co.plasticcity:jmata:0.9.2'
 }
 ```
 ## Maven
@@ -13,7 +13,7 @@ dependencies {
 <dependency>
 	<groupId>kr.co.plasticcity</groupId>
 	<artifactId>jmata</artifactId>
-	<version>0.8.4</version>
+	<version>0.9.2</version>
 	<type>pom</type>
 </dependency>
 ```
